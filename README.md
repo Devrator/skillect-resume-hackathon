@@ -261,3 +261,14 @@ Configure in **Vercel Dashboard → Your Project → Settings → Environment Va
 | Neon | Serverless Postgres | Less mature auth story |
 | MongoDB Atlas | Flexible schema | JSON-only · Less relational |
 
+
+# Made in Shankara Global Hackthon
+## Team name - Skillect
+## Members include:-
+```bash
+Dakshesh Kasana - (backend)
+Deepak Sharma - (Frontend)
+Daksh Samberwal - (Frontend)
+Aryan Agarwal - assisted
+diyanshu singhal - assisted
+```
